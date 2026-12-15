@@ -1,0 +1,7 @@
+{
+  "name": "InfraPulse AI",
+  "description": "Intelligent Infrastructure Operations & Quality Governance — Project Monitoring, Contractor Allocation, Approval Workflows, and AI Vision Inspection.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
